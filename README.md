@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
+  <source media="(max-width: 800px)" srcset="./assets/profile-banner-mobile.svg">
   <img src="./assets/profile-banner.svg" alt="JamesKhor — security research and open-source engineering" width="100%">
 </picture>
 
