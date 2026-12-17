@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 800px)" srcset="./assets/profile-banner-mobile.svg">
-  <img src="./assets/profile-banner.svg" alt="JamesKhor — security research and open-source engineering" width="100%">
-</picture>
+# JamesKhor
 
 I investigate application security issues, help open-source projects ship fixes, and build tools around AI and the web. My recent public work is with [ARTEX](https://github.com/BaaRai/ARTEX).
 
