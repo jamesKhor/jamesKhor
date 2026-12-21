@@ -14,6 +14,16 @@ A Moderate advisory published in December 2026. GitHub credits me as the reporte
 - [Matched assessment requests to native task activity](https://github.com/BaaRai/ARTEX/pull/709).
 - [Scoped a scanner User-Agent override to approved origins](https://github.com/BaaRai/ARTEX/pull/509).
 
+## Recent merged PRs
+
+<!-- recent-merged-prs:start -->
+- [fix(web): read theme preset metadata from CSS comments](https://github.com/BaaRai/ARTEX/pull/1650) · BaaRai/ARTEX
+- [fix(web): keep the sticky navbar anchored to the page](https://github.com/BaaRai/ARTEX/pull/1649) · BaaRai/ARTEX
+- [fix(web): expose the active sidebar state on the toggle](https://github.com/BaaRai/ARTEX/pull/1648) · BaaRai/ARTEX
+- [fix(web): finish scrolling to the end when content grows during the animation](https://github.com/BaaRai/ARTEX/pull/1647) · BaaRai/ARTEX
+- [fix(web): reset search on shortcut close and respect focused editors](https://github.com/BaaRai/ARTEX/pull/1646) · BaaRai/ARTEX
+<!-- recent-merged-prs:end -->
+
 ## Projects
 
 - [CS2 Major Pick’Em](https://github.com/jamesKhor/cs2-major-pickem) — a prediction skill with a simulator and archived results.
