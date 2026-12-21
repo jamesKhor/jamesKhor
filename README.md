@@ -5,10 +5,10 @@ I investigate application security issues, help open-source projects ship fixes,
 ## Published security advisories
 
 **[Nextcloud MCP Server: reused LDAP login can access a former user's SAR baskets](https://github.com/cbcoutinho/nextcloud-mcp-server/security/advisories/GHSA-j4j2-4425-9j4g)**  
-A Moderate advisory published in December 2026. GitHub credits me as the reporter; the patched version is 0.274.2.
+A Moderate advisory published in December 2026. The patched version is 0.274.2.
 
 **[ARTEX: removed group members could retain chat approval access](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-67c6-gwmg-5crq)**  
-A Moderate advisory published in December 2026. GitHub credits me as the reporter, and the fix shipped in [ARTEX v0.7.1](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1).
+A Moderate advisory published in December 2026. The fix shipped in [ARTEX v0.7.1](https://github.com/BaaRai/ARTEX/releases/tag/v0.7.1).
 
 ## Selected merged PRs
 
