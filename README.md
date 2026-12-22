@@ -20,11 +20,11 @@ A Moderate advisory published in December 2026. The fix shipped in [ARTEX v0.7.1
 ## Recent merged PRs
 
 <!-- recent-merged-prs:start -->
-- [fix(web): keep table page numbers visible in narrow layouts](https://github.com/BaaRai/ARTEX/pull/1835) · BaaRai/ARTEX
-- [fix(web): wrap long words and links in Markdown previews](https://github.com/BaaRai/ARTEX/pull/1834) · BaaRai/ARTEX
-- [fix(web): reject duplicate keys in locale dictionaries](https://github.com/BaaRai/ARTEX/pull/1833) · BaaRai/ARTEX
-- [fix(web): resolve the monospace font on the root element](https://github.com/BaaRai/ARTEX/pull/1832) · BaaRai/ARTEX
-- [fix(web): round notification backlog hours consistently at midpoints](https://github.com/BaaRai/ARTEX/pull/1831) · BaaRai/ARTEX
+- [fix(web): preserve preset colors across CSS selector quote styles](https://github.com/BaaRai/ARTEX/pull/1852) · BaaRai/ARTEX
+- [fix(web): show copy confirmation only for the current text](https://github.com/BaaRai/ARTEX/pull/1851) · BaaRai/ARTEX
+- [fix(web): keep Retry visible beside long load errors](https://github.com/BaaRai/ARTEX/pull/1850) · BaaRai/ARTEX
+- [fix(web): return focus to the profile button on Preferences Escape](https://github.com/BaaRai/ARTEX/pull/1849) · BaaRai/ARTEX
+- [fix(web): connect notification channel labels to their dropdowns](https://github.com/BaaRai/ARTEX/pull/1848) · BaaRai/ARTEX
 <!-- recent-merged-prs:end -->
 
 ## Projects
