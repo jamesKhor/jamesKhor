@@ -20,11 +20,11 @@ A Moderate advisory published in December 2026. The fix shipped in [ARTEX v0.7.1
 ## Recent merged PRs
 
 <!-- recent-merged-prs:start -->
-- [fix(web): preserve preset colors across CSS selector quote styles](https://github.com/BaaRai/ARTEX/pull/1852) · BaaRai/ARTEX
-- [fix(web): show copy confirmation only for the current text](https://github.com/BaaRai/ARTEX/pull/1851) · BaaRai/ARTEX
-- [fix(web): keep Retry visible beside long load errors](https://github.com/BaaRai/ARTEX/pull/1850) · BaaRai/ARTEX
-- [fix(web): return focus to the profile button on Preferences Escape](https://github.com/BaaRai/ARTEX/pull/1849) · BaaRai/ARTEX
-- [fix(web): connect notification channel labels to their dropdowns](https://github.com/BaaRai/ARTEX/pull/1848) · BaaRai/ARTEX
+- [fix(web): keep long popover lists scrollable within the viewport](https://github.com/BaaRai/ARTEX/pull/2160) · BaaRai/ARTEX
+- [fix(web): keep footnote links within their Markdown document](https://github.com/BaaRai/ARTEX/pull/2163) · BaaRai/ARTEX
+- [fix(web): restore other preferences when one appearance cookie is malformed](https://github.com/BaaRai/ARTEX/pull/2162) · BaaRai/ARTEX
+- [fix(web): distinguish selected preferences in dark Brutalist](https://github.com/BaaRai/ARTEX/pull/2161) · BaaRai/ARTEX
+- [fix(web): keep long confirmation dialogs within the viewport](https://github.com/BaaRai/ARTEX/pull/2159) · BaaRai/ARTEX
 <!-- recent-merged-prs:end -->
 
 ## Projects
